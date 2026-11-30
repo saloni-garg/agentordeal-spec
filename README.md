@@ -46,6 +46,10 @@ the `specification` field and citation string.
   the detector definitions, stated precisely enough to reimplement.
 - `calibration/` -- the calibration protocol and the pinned verdicts
   for the three reference agents.
+- `conformance/` -- the conformance test-vector package: fixed inputs,
+  expected detector outcomes, recorded traces with expected scores,
+  and a runner-agnostic checker (`python3 conformance/check_vectors.py`)
+  an independent implementation can run without the reference runner.
 - `VERSIONING.md` -- the stability policy: released batteries are
   immutable, scores are never silently changed, old batteries remain
   runnable and citable indefinitely.

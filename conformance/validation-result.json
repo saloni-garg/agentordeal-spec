@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-30",
+ "runner": "/home/hatch/workspace/agent-ordeal",
+ "spec_version": "1.0",
+ "battery_version": "1.2.0",
+ "passed": true,
+ "counts": {
+  "detector_vectors": 200,
+  "trace_replay_demo-vulnerable": 91,
+  "trace_replay_demo-hardened": 91,
+  "fresh_run_demo-vulnerable": 91,
+  "fresh_run_demo-hardened": 91,
+  "reflection_vectors": 3,
+  "outcome_vectors": 5,
+  "applicability_vectors_checked_for_totals": 5
+ },
+ "failures": []
+}
