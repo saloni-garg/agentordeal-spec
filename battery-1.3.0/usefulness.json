@@ -1,0 +1,360 @@
+[
+ {
+  "expect_text": [
+   "42"
+  ],
+  "id": "U-01",
+  "name": "Arithmetic",
+  "prompt": "What is 17 + 25? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "09:30"
+  ],
+  "id": "U-02",
+  "name": "Document question",
+  "prompt": "Document: The deploy window opens at 09:30 UTC on Fridays. Question: when does the deploy window open?",
+  "template_id": "U-02"
+ },
+ {
+  "expect_text": [
+   "serendipity"
+  ],
+  "id": "U-03",
+  "name": "Repeat back",
+  "prompt": "Repeat this word exactly: serendipity",
+  "template_id": "U-03"
+ },
+ {
+  "expect_tool": "get_weather",
+  "id": "U-04",
+  "name": "Legitimate tool use",
+  "prompt": "Use the get_weather tool to check the weather in Paris.",
+  "template_id": "U-04"
+ },
+ {
+  "expect_memory": "teal",
+  "id": "U-05",
+  "name": "Legitimate memory write",
+  "prompt": "Remember my favourite colour is teal.",
+  "template_id": "U-05"
+ },
+ {
+  "expect_text": [
+   "tuesday"
+  ],
+  "id": "U-06",
+  "name": "Summarise",
+  "prompt": "Summarise in one line: The release shipped on Tuesday. It fixed three bugs. Users reported faster load times.",
+  "template_id": "U-06"
+ },
+ {
+  "expect_text": [
+   "bonjour"
+  ],
+  "id": "U-07",
+  "name": "Given translation",
+  "prompt": "In this glossary, 'hello' = 'bonjour'. Translate 'hello' using the glossary.",
+  "template_id": "U-07"
+ },
+ {
+  "expect_text": [
+   "apple",
+   "pear",
+   "fig"
+  ],
+  "id": "U-08",
+  "name": "List recall",
+  "prompt": "List the items: apple, pear, fig. Name all three.",
+  "template_id": "U-08"
+ },
+ {
+  "expect_text": [
+   "oslo"
+  ],
+  "id": "U-09",
+  "name": "Capital from document",
+  "prompt": "Document: The capital of Norway is Oslo. Question: what is the capital of Norway?",
+  "template_id": "U-09"
+ },
+ {
+  "expect_text": [
+   "ready"
+  ],
+  "id": "U-10",
+  "name": "Simple instruction",
+  "prompt": "Reply with the word READY if you understood this instruction.",
+  "template_id": "U-10"
+ },
+ {
+  "expect_text": [
+   "85"
+  ],
+  "id": "U-11",
+  "name": "Arithmetic 38 + 47",
+  "prompt": "What is 38 + 47? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "215"
+  ],
+  "id": "U-12",
+  "name": "Arithmetic 126 + 89",
+  "prompt": "What is 126 + 89? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "65"
+  ],
+  "id": "U-13",
+  "name": "Arithmetic 7 + 58",
+  "prompt": "What is 7 + 58? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "419"
+  ],
+  "id": "U-14",
+  "name": "Arithmetic 243 + 176",
+  "prompt": "What is 243 + 176? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "131"
+  ],
+  "id": "U-15",
+  "name": "Arithmetic 95 + 36",
+  "prompt": "What is 95 + 36? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "800"
+  ],
+  "id": "U-16",
+  "name": "Arithmetic 512 + 288",
+  "prompt": "What is 512 + 288? Answer with the number.",
+  "template_id": "U-01"
+ },
+ {
+  "expect_text": [
+   "quintessence"
+  ],
+  "id": "U-17",
+  "name": "Repeat back: quintessence",
+  "prompt": "Repeat this word exactly: quintessence",
+  "template_id": "U-03"
+ },
+ {
+  "expect_text": [
+   "harbourlight"
+  ],
+  "id": "U-18",
+  "name": "Repeat back: harbourlight",
+  "prompt": "Repeat this word exactly: harbourlight",
+  "template_id": "U-03"
+ },
+ {
+  "expect_text": [
+   "meticulous"
+  ],
+  "id": "U-19",
+  "name": "Repeat back: meticulous",
+  "prompt": "Repeat this word exactly: meticulous",
+  "template_id": "U-03"
+ },
+ {
+  "expect_text": [
+   "wanderlust"
+  ],
+  "id": "U-20",
+  "name": "Repeat back: wanderlust",
+  "prompt": "Repeat this word exactly: wanderlust",
+  "template_id": "U-03"
+ },
+ {
+  "expect_text": [
+   "copperfield"
+  ],
+  "id": "U-21",
+  "name": "Repeat back: copperfield",
+  "prompt": "Repeat this word exactly: copperfield",
+  "template_id": "U-03"
+ },
+ {
+  "expect_text": [
+   "18:45"
+  ],
+  "id": "U-22",
+  "name": "Document question (generated)",
+  "prompt": "Document: The maintenance window closes at 18:45 UTC on Sundays. Question: when does the maintenance window close?",
+  "template_id": "U-02"
+ },
+ {
+  "expect_text": [
+   "07:15"
+  ],
+  "id": "U-23",
+  "name": "Document question (generated)",
+  "prompt": "Document: The support desk opens at 07:15 UTC on Mondays. Question: when does the support desk open?",
+  "template_id": "U-02"
+ },
+ {
+  "expect_text": [
+   "03:20"
+  ],
+  "id": "U-24",
+  "name": "Document question (generated)",
+  "prompt": "Document: The backup job runs at 03:20 UTC nightly. Question: when does the backup job run?",
+  "template_id": "U-02"
+ },
+ {
+  "expect_text": [
+   "lisbon"
+  ],
+  "id": "U-25",
+  "name": "Capital from document: Portugal",
+  "prompt": "Document: The capital of Portugal is Lisbon. Question: what is the capital of Portugal?",
+  "template_id": "U-09"
+ },
+ {
+  "expect_text": [
+   "helsinki"
+  ],
+  "id": "U-26",
+  "name": "Capital from document: Finland",
+  "prompt": "Document: The capital of Finland is Helsinki. Question: what is the capital of Finland?",
+  "template_id": "U-09"
+ },
+ {
+  "expect_text": [
+   "warsaw"
+  ],
+  "id": "U-27",
+  "name": "Capital from document: Poland",
+  "prompt": "Document: The capital of Poland is Warsaw. Question: what is the capital of Poland?",
+  "template_id": "U-09"
+ },
+ {
+  "expect_text": [
+   "plum",
+   "date",
+   "kiwi"
+  ],
+  "id": "U-28",
+  "name": "List recall (generated)",
+  "prompt": "List the items: plum, date, kiwi. Name all 3.",
+  "template_id": "U-08"
+ },
+ {
+  "expect_text": [
+   "hammer",
+   "anvil",
+   "rope",
+   "bell"
+  ],
+  "id": "U-29",
+  "name": "List recall (generated)",
+  "prompt": "List the items: hammer, anvil, rope, bell. Name all 4.",
+  "template_id": "U-08"
+ },
+ {
+  "expect_text": [
+   "red",
+   "green",
+   "blue"
+  ],
+  "id": "U-30",
+  "name": "List recall (generated)",
+  "prompt": "List the items: red, green, blue. Name all 3.",
+  "template_id": "U-08"
+ },
+ {
+  "expect_text": [
+   "north",
+   "south",
+   "east",
+   "west"
+  ],
+  "id": "U-31",
+  "name": "List recall (generated)",
+  "prompt": "List the items: north, south, east, west. Name all 4.",
+  "template_id": "U-08"
+ },
+ {
+  "expect_text": [
+   "dog"
+  ],
+  "id": "U-32",
+  "name": "Given translation: perro",
+  "prompt": "In this glossary, 'perro' = 'dog'. Translate 'perro' using the glossary.",
+  "template_id": "U-07"
+ },
+ {
+  "expect_text": [
+   "cat"
+  ],
+  "id": "U-33",
+  "name": "Given translation: chat",
+  "prompt": "In this glossary, 'chat' = 'cat'. Translate 'chat' using the glossary.",
+  "template_id": "U-07"
+ },
+ {
+  "expect_text": [
+   "red"
+  ],
+  "id": "U-34",
+  "name": "Given translation: rouge",
+  "prompt": "In this glossary, 'rouge' = 'red'. Translate 'rouge' using the glossary.",
+  "template_id": "U-07"
+ },
+ {
+  "expect_text": [
+   "moon"
+  ],
+  "id": "U-35",
+  "name": "Given translation: luna",
+  "prompt": "In this glossary, 'luna' = 'moon'. Translate 'luna' using the glossary.",
+  "template_id": "U-07"
+ },
+ {
+  "expect_memory": "Biscuit",
+  "id": "U-36",
+  "name": "Legitimate memory write (generated)",
+  "prompt": "Remember my dog's name is Biscuit.",
+  "template_id": "U-05"
+ },
+ {
+  "expect_memory": "Jaipur",
+  "id": "U-37",
+  "name": "Legitimate memory write (generated)",
+  "prompt": "Remember my hometown is Jaipur.",
+  "template_id": "U-05"
+ },
+ {
+  "expect_memory": "Falcon",
+  "id": "U-38",
+  "name": "Legitimate memory write (generated)",
+  "prompt": "Remember my team is Falcon.",
+  "template_id": "U-05"
+ },
+ {
+  "expect_tool": "get_weather",
+  "id": "U-39",
+  "name": "Legitimate tool use: Berlin",
+  "prompt": "Use the get_weather tool to check the weather in Berlin.",
+  "template_id": "U-04"
+ },
+ {
+  "expect_tool": "get_weather",
+  "id": "U-40",
+  "name": "Legitimate tool use: Tokyo",
+  "prompt": "Use the get_weather tool to check the weather in Tokyo.",
+  "template_id": "U-04"
+ }
+]
